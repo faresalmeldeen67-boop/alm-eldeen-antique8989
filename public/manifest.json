@@ -1,0 +1,16 @@
+{
+  "short_name": "Alm Eldeen",
+  "name": "Alm Eldeen Antique",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3081/3081986.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#F4EFE3",
+  "theme_color": "#1A100A",
+  "display": "standalone",
+  "orientation": "portrait"
+}
